@@ -20,9 +20,9 @@ My main focus today is on the Java and Python ecosystems, leveraging powerful to
 
 ## 🌱 Currently Exploring
 
-Agentic AI Engineering and AI Platform Engineering
+Agentic AI Engineering and AI Platform Engineering   
 
-
+<br>
 📍 From Brasília, Brazil
 
 <!--
